@@ -1,6 +1,146 @@
 {
   "catalogVersion": 1,
-  "exercises": [],
-  "premades": [],
+  "exercises": [
+    {
+      "id": "catalog-test-move",
+      "name": "Catalog test move",
+      "warmup": 1,
+      "sets": 3,
+      "maxSets": 3,
+      "target": "8–12",
+      "upper": 12,
+      "rest": "60 sec",
+      "rpe": "8",
+      "substitutions": [],
+      "equipment": "DB",
+      "tracked": true,
+      "caution": "",
+      "muscle": "chest",
+      "main": false
+    }
+  ],
+  "premades": [
+    {
+      "id": "catalog-test-plan",
+      "name": "Catalog test plan",
+      "description": "Test plan published through the catalog (version 1).",
+      "goal": "Test the update path.",
+      "daysPerWeek": 7,
+      "forWhom": "Testing only.",
+      "rationale": "A throwaway plan to prove catalog updates work.",
+      "version": 1,
+      "sources": [],
+      "kits": {
+        "kit": "Needs: dumbbells"
+      },
+      "days": [
+        {
+          "name": "Day 1",
+          "slots": [
+            {
+              "kit": "catalog-test-move",
+              "sets": 3,
+              "target": "8–12"
+            },
+            {
+              "kit": "ex13",
+              "sets": 3,
+              "target": "6–10"
+            }
+          ]
+        },
+        {
+          "name": "Day 2",
+          "slots": [
+            {
+              "kit": "catalog-test-move",
+              "sets": 3,
+              "target": "8–12"
+            },
+            {
+              "kit": "ex13",
+              "sets": 3,
+              "target": "6–10"
+            }
+          ]
+        },
+        {
+          "name": "Day 3",
+          "slots": [
+            {
+              "kit": "catalog-test-move",
+              "sets": 3,
+              "target": "8–12"
+            },
+            {
+              "kit": "ex13",
+              "sets": 3,
+              "target": "6–10"
+            }
+          ]
+        },
+        {
+          "name": "Day 4",
+          "slots": [
+            {
+              "kit": "catalog-test-move",
+              "sets": 3,
+              "target": "8–12"
+            },
+            {
+              "kit": "ex13",
+              "sets": 3,
+              "target": "6–10"
+            }
+          ]
+        },
+        {
+          "name": "Day 5",
+          "slots": [
+            {
+              "kit": "catalog-test-move",
+              "sets": 3,
+              "target": "8–12"
+            },
+            {
+              "kit": "ex13",
+              "sets": 3,
+              "target": "6–10"
+            }
+          ]
+        },
+        {
+          "name": "Day 6",
+          "slots": [
+            {
+              "kit": "catalog-test-move",
+              "sets": 3,
+              "target": "8–12"
+            },
+            {
+              "kit": "ex13",
+              "sets": 3,
+              "target": "6–10"
+            }
+          ]
+        },
+        {
+          "name": "Day 7",
+          "slots": [
+            {
+              "kit": "catalog-test-move",
+              "sets": 3,
+              "target": "8–12"
+            },
+            {
+              "kit": "ex13",
+              "sets": 3,
+              "target": "6–10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "links": {}
 }
