@@ -22,13 +22,13 @@
   "premades": [
     {
       "id": "catalog-test-plan",
-      "name": "Catalog test plan",
-      "description": "Test plan published through the catalog (version 1).",
+      "name": "Catalog test plan v2",
+      "description": "Test plan published through the catalog (version 2).",
       "goal": "Test the update path.",
       "daysPerWeek": 7,
       "forWhom": "Testing only.",
       "rationale": "A throwaway plan to prove catalog updates work.",
-      "version": 1,
+      "version": 2,
       "sources": [],
       "kits": {
         "kit": "Needs: dumbbells"
