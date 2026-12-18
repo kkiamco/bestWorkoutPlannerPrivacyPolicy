@@ -1,1 +1,6 @@
-{"catalogVersion":1,"exercises":[{"id":"Bad Id","name":"Broken","sets":3,"rpe":"8"}],"premades":[],"links":{}}
+{
+  "catalogVersion": 1,
+  "exercises": [],
+  "premades": [],
+  "links": {}
+}
